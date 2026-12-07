@@ -210,17 +210,7 @@ python main.py --config optimization_config.json
 
 ---
 
-## 5. Submission checklist
-
-- [ ] Source code
-- [ ] Run results (raw outputs, CSVs, aggregated data, plots)
-- [ ] Presentation (5-10 min, English)
-- [ ] Everything packed in one archive and uploaded to the assignment page by **8 January 2027**
-- [ ] Presentation and Q&A in Lab 11 (11-17 January 2027)
-
----
-
-## 6. Authors
+## 5. Authors
 
 - Mihai Albu: `<contributions>`
 - `<Teammate name>`: `<contributions>`
